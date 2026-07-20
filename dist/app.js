@@ -48,4 +48,3 @@ app.get("/", (req, res) => {
 app.use(notFounde);
 app.use(globalErrorHandler);
 export default app;
-//# sourceMappingURL=app.js.map

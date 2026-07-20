@@ -6,4 +6,3 @@ export const handleCastError = (err) => {
         message: "invalid mongoDB Object id"
     };
 };
-//# sourceMappingURL=handleCastError.js.map

@@ -24,4 +24,3 @@ export const createUserZodSchema = z.object({
         .string({ error: "Address must be string" })
         .optional(),
 });
-//# sourceMappingURL=user.validation.js.map

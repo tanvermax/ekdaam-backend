@@ -7,4 +7,3 @@ import { Router } from "express";
 // import { transactionController } from "../transaction/transaction.controller";
 const router = Router();
 export const UserRoutes = router;
-//# sourceMappingURL=user.route.js.map

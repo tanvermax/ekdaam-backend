@@ -28,4 +28,3 @@ export const validateRequest = (ZodSchema) => async (req, res, next) => {
         next(error);
     }
 };
-//# sourceMappingURL=validationRequest.js.map

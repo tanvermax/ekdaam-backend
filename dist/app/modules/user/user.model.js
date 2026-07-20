@@ -31,4 +31,3 @@ const useSchema = new Schema({
     timestamps: true,
 });
 export const User = model("User", useSchema);
-//# sourceMappingURL=user.model.js.map

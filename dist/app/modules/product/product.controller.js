@@ -93,4 +93,3 @@ export const ProductController = {
 // deleteProduct, getAllProduct,
 // updateProduct, getproductdetails
 };
-//# sourceMappingURL=product.controller.js.map

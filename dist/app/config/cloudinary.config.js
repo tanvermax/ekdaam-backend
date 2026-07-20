@@ -51,4 +51,3 @@ export const deleteImageForCloudinary = async (url) => {
     }
 };
 export const cloudinaryUpload = cloudinary;
-//# sourceMappingURL=cloudinary.config.js.map

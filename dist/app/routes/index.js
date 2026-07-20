@@ -12,4 +12,3 @@ moduleRoutes.forEach((route) => {
         router.use(route.path, route.route);
     }
 });
-//# sourceMappingURL=index.js.map

@@ -33,4 +33,3 @@ import { envVarse } from '../config/env.js';
 //         next(error);
 //     }
 // }
-//# sourceMappingURL=cheakAuth.js.map

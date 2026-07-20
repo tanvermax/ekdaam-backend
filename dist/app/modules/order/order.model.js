@@ -41,4 +41,3 @@ orderSchema.index({ userId: 1 });
 orderSchema.index({ status: 1 });
 orderSchema.index({ createdAt: -1 }); // কারণ আপনি রেডিমেড সর্ট করছেন -1 দিয়ে
 export const OrderModel = model('Order', orderSchema);
-//# sourceMappingURL=order.model.js.map

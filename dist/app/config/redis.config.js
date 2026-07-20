@@ -19,4 +19,3 @@ export const connectRedis = async () => {
         console.log("Redis Conneted");
     }
 };
-//# sourceMappingURL=redis.config.js.map

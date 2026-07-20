@@ -8,4 +8,3 @@ const notFounde = (req, res, next) => {
     next(new AppError(httpStatus.NOT_FOUND, 'ROutte Not founde'));
 };
 export default notFounde;
-//# sourceMappingURL=notFounde.js.map

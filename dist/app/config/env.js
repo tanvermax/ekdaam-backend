@@ -62,4 +62,3 @@ const loadEnvVariables = () => {
     };
 };
 export const envVarse = loadEnvVariables();
-//# sourceMappingURL=env.js.map

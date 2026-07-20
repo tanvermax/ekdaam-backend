@@ -64,4 +64,3 @@ process.on("SIGTERM", () => {
         process.exit(0);
     }
 });
-//# sourceMappingURL=server.js.map

@@ -68,4 +68,3 @@ export const globalErrorHandler = async (err, req, res, next) => {
         stack: envVarse.NODE_ENV === "development" ? err.stack : null
     });
 };
-//# sourceMappingURL=globalerrorhandler.js.map

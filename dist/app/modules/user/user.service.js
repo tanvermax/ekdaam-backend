@@ -41,4 +41,3 @@ const getMe = async (userId) => {
 export const userService = {
     createUser, getMe
 };
-//# sourceMappingURL=user.service.js.map

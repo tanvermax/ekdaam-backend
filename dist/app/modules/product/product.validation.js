@@ -16,4 +16,3 @@ export const CreateProductZodSchema = z.object({
     isActive: z.boolean().default(true),
 });
 // ✅ Inferred Type
-//# sourceMappingURL=product.validation.js.map

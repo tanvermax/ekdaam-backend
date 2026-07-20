@@ -152,4 +152,3 @@ export const userController = {
 // addmoney, userwithdrawmoney, sendmoney
 // getallhistory
 };
-//# sourceMappingURL=user.controller.js.map

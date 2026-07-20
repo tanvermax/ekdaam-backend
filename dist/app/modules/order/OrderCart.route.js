@@ -12,4 +12,3 @@ router.patch("/:id", OrderController.updateOrder);
 // ৫. সিস্টেম থেকে কোনো অর্ডার মুছে ফেলার এন্ডপয়েন্ট (DELETE)
 router.delete("/:id", OrderController.deleteOrder);
 export const OrderRoute = router;
-//# sourceMappingURL=OrderCart.route.js.map

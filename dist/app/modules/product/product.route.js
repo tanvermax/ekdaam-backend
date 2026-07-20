@@ -15,4 +15,3 @@ const router = Router();
 // router.delete("/:id", cheakAuth(Role.ADMIN), ProductController.deleteProduct);
 // router.post("/order",cheakAuth(...Object.values(Role)),ProductController.order)
 export const ProductRoute = router;
-//# sourceMappingURL=product.route.js.map

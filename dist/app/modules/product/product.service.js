@@ -137,4 +137,3 @@
 export const productService = {
 // createProduct, deleteProduct, addToCartIntoDB, getAllProduct, updateproduct, getproductDetails
 };
-//# sourceMappingURL=product.service.js.map

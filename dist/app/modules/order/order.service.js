@@ -37,4 +37,3 @@ export const OrderService = {
     updateOrderInDB,
     deleteOrderFromDB,
 };
-//# sourceMappingURL=order.service.js.map

@@ -106,4 +106,3 @@ export const OrderController = {
     updateOrder,
     deleteOrder,
 };
-//# sourceMappingURL=Order.controller.js.map

@@ -17,4 +17,3 @@ const ProductSchema = new Schema({
     timestamps: true, // adds createdAt & updatedAt automatically
 });
 export const Product = model("Product", ProductSchema);
-//# sourceMappingURL=product.model.js.map
